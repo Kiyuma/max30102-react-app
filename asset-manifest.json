@@ -1,0 +1,16 @@
+{
+  "files": {
+    "main.css": "/max30102-react-app/static/css/main.86a0574b.css",
+    "main.js": "/max30102-react-app/static/js/main.2c1aa885.js",
+    "static/js/453.b4cde89e.chunk.js": "/max30102-react-app/static/js/453.b4cde89e.chunk.js",
+    "static/media/alarm.mp3": "/max30102-react-app/static/media/alarm.b148feed00a43d865d51.mp3",
+    "index.html": "/max30102-react-app/index.html",
+    "main.86a0574b.css.map": "/max30102-react-app/static/css/main.86a0574b.css.map",
+    "main.2c1aa885.js.map": "/max30102-react-app/static/js/main.2c1aa885.js.map",
+    "453.b4cde89e.chunk.js.map": "/max30102-react-app/static/js/453.b4cde89e.chunk.js.map"
+  },
+  "entrypoints": [
+    "static/css/main.86a0574b.css",
+    "static/js/main.2c1aa885.js"
+  ]
+}
